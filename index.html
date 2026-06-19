@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XAI - Heart Disease Predictor with SHAP & LIME</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🧠 Explainable AI Decision System</h1>
+            <p>Heart Disease Risk Prediction with SHAP + LIME</p>
+        </div>
+
+        <div class="main-grid">
+            <div class="card">
+                <h2>📋 Patient Data</h2>
+                <form id="predictionForm">
+                    <div id="formFields"></div>
+                    <button type="submit">🔍 Analyze with XAI</button>
+                </form>
+            </div>
+
+            <div class="card">
+                <h2>🎯 AI Decision</h2>
+                <div id="loading" class="loading" style="display:none">
+                    <div class="spinner"></div>
+                    <p>Generating SHAP & LIME explanations...</p>
+                </div>
+                <div id="results"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
